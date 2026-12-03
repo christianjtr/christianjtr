@@ -1,4 +1,4 @@
-# Hi, I'm Christian José! 👋
+# Hola, I'm Christian José! 👋
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Explore-484FD9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://christianjtr.github.io) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/christianjtr/)
 
@@ -8,7 +8,7 @@
   <img align="right" src="https://github.com/christianjtr/christianjtr/blob/main/link-eating-cake.gif" width="280" alt="the-legend-of-zelda-link">
 </picture>
 
-### **Product-minded Engineer | Solutions, Integrations, and Digital Experiences**
+### **Product-minded Engineer | End-to-End Digital Solutions | Workflows & Integrations**
 
 *Building web products and integrations for real-world problems.*
 
