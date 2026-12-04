@@ -8,7 +8,7 @@
   <img align="right" src="https://github.com/christianjtr/christianjtr/blob/main/link-eating-cake.gif" width="280" alt="the-legend-of-zelda-link">
 </picture>
 
-#### **Product-minded Engineer | End-to-End Digital Solutions | Workflows & Integrations**
+#### **Product-minded Engineer | Delivering End-to-End Digital Solutions**
 
 *Building web products and integrations for real-world problems.*
 
