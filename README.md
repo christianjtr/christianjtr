@@ -10,14 +10,14 @@
 
 ### What I work on
 
-🧪 **Currently Exploring and Building:**  · Agentic Workflows · RAGs/MCPs/Tooling · Data Engineering
+🧪 **Currently Exploring and Building:**  · Agentic Workflows · RAGs/MCPs/Tooling
 
 | Focus | Areas |
 | :--- | :--- |
 | 🛠️ **Product Engineering** | End-to-end web development, technical design & delivery |
 | 🔌 **Solutions & Integrations** | APIs, third-party services & operational workflows |
 | 📊 **Data & Observability** | SQL, analytics, monitoring & data-driven decisions |
-| 🤖 **Applied AI & Automation** | Workflows & practical AI experiments and solutions
+| 🤖 **Applied AI & Automation** | Workflows, practical AI experiments and Data Engineering
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Explore-484FD9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://christianjtr.github.io) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/christianjtr/)
 
