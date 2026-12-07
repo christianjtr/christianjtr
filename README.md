@@ -3,7 +3,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github.com/christianjtr/christianjtr/blob/main/link-eating-cake.gif">
   <source media="(prefers-color-scheme: light)" srcset="https://github.com/christianjtr/christianjtr/blob/main/link-eating-cake.gif">
-  <img align="right" src="https://github.com/christianjtr/christianjtr/blob/main/link-eating-cake.gif" width="300" alt="the-legend-of-zelda-link">
+  <img align="right" src="https://github.com/christianjtr/christianjtr/blob/main/link-eating-cake.gif" width="250" alt="the-legend-of-zelda-link">
 </picture>
 
 *Building practical software at the intersection of product, technology, and business.*
